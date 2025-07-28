@@ -1,10 +1,10 @@
-# 🧩 FeNNet-MHC notebook
+#  FeNNet-MHC notebook
 
 *  Python jupyter notebooks for data analysis in FeNNet-MHC project.
 
 ---
 
-## 🛠 Requirements / Dependencies
+##  Requirements / Dependencies
 
 - Python >=3.10
 - Required modules:
