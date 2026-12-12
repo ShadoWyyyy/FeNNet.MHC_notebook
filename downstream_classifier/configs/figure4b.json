@@ -1,0 +1,38 @@
+{
+  "package_commit": "a5323dbb6dd632d15feac112d32d29cb852bf080",
+  "historical_training_commit": "UNKNOWN",
+  "record_source": "results/figure4b/binding_classifier_metrics.json",
+  "train": {
+    "epochs": 5,
+    "batch_size": 1024,
+    "embedding_batch_size": 1024,
+    "weight_decay": 1e-05,
+    "dropout": 0.2,
+    "hidden_dims": [
+      512,
+      128
+    ],
+    "validation_fraction": 0.05,
+    "random_state": 42,
+    "min_peptide_length": 8,
+    "max_peptide_length": 15,
+    "head_learning_rate": 0.0005,
+    "peptide_encoder_learning_rate": 1e-05,
+    "flank_encoder_learning_rate": 1e-05,
+    "scheduler": "none",
+    "early_stopping_patience": 1,
+    "early_stopping_min_delta": 0.0001,
+    "use_flanks": true,
+    "separate_flank_encoder": true,
+    "fine_tune_hla_encoder": false,
+    "init_peptide_encoder_from_pretrained": true,
+    "init_flank_encoder_from_pretrained": true
+  },
+  "predict": {
+    "batch_size": 4096,
+    "embedding_batch_size": 1024
+  },
+  "checkpoint_selection": "Pooled validation average precision with min_delta; not test metrics",
+  "auto_pos_weight_observed": 6.2537725173675724,
+  "best_epoch_observed": 5
+}

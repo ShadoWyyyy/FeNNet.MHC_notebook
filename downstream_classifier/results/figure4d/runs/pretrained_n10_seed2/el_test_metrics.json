@@ -1,0 +1,6 @@
+{
+  "predictions_csv": "curve_runs_balanced/pretrained_n10_seed2/el_test_with_classifier.csv",
+  "num_alleles": 24,
+  "median_ap": 0.9035259708637191,
+  "median_auroc": 0.9636397161803945
+}
