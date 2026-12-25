@@ -23,4 +23,4 @@ python scripts/verify.py --out-dir verification
 
 ## Research notebooks
 
-The numbered notebooks use the earlier `fennet_mhc` environment (Python 3.10+). Explore [representation learning](1-3.train.ipynb), [immunopeptidomics](2-2.generate_fasta_for_DDA.ipynb), [HLA clustering](3-1.plot_HLA_clustering.ipynb), [structural analysis](4-1.clustered_MHC_for_structure_motif.ipynb) or [fine-tuning](7-1.prep_fine_tuining_data.ipynb).
+The numbered notebooks use the earlier `fennet_mhc` environment (Python 3.10+). Explore [representation learning](notebooks/1-3.train.ipynb), [immunopeptidomics](notebooks/2-2.generate_fasta_for_DDA.ipynb), [HLA clustering](notebooks/3-1.plot_HLA_clustering.ipynb), [structural analysis](notebooks/4-1.clustered_MHC_for_structure_motif.ipynb) or [fine-tuning](notebooks/7-1.prep_fine_tuining_data.ipynb).
