@@ -1,0 +1,18 @@
+{
+  "mhc_model_v20240819.pt": {
+    "sha256": "daf51a2545282fa8dab64a9b176836c7a81417e401bf596e119f5a9d5909e3ea",
+    "size_bytes": 11093387
+  },
+  "pept_model_v20240819.pt": {
+    "sha256": "61f7ebc235f7c3e4ec11a4a40eb14803307a1c18c2666f5d2803258018a3a6aa",
+    "size_bytes": 44803916
+  },
+  "mhc_embeds_v20240819.pkl": {
+    "sha256": "0d60f213666657d6226868890ce1d9cd83e81bc9aa079c5c3a101360f4eef3a6",
+    "size_bytes": 36623366
+  },
+  "binding_classifier.pt": {
+    "sha256": "0b0036054781900010cc967f2a76a81573a8ed4711f7e5d944a1fbfd51d0326e",
+    "size_bytes": 96761546
+  }
+}

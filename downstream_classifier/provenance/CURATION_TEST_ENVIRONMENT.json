@@ -1,0 +1,12 @@
+{
+  "python": "3.11.14 | packaged by conda-forge | (main, Oct 13 2025, 14:00:26) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows CPU",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "pytest": "9.2.0",
+    "torch": "2.9.0+cpu",
+    "fennomix-mhc": "0.1.0rc1"
+  }
+}

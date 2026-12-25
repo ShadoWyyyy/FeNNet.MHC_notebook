@@ -1,0 +1,33 @@
+{
+  "dataset_id": "5w2zg5jn27",
+  "version": 1,
+  "doi": "10.17632/5w2zg5jn27.1",
+  "landing_page": "https://data.mendeley.com/datasets/5w2zg5jn27/1",
+  "metadata_url": "https://data.mendeley.com/public-api/datasets/5w2zg5jn27",
+  "license": {
+    "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+    "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+    "url": "http://creativecommons.org/licenses/by/4.0",
+    "category": "Creative",
+    "short_name": "CC BY 4.0",
+    "full_name": "Creative Commons Attribution 4.0 International"
+  },
+  "files": [
+    {
+      "filename": "el_train.csv",
+      "file_id": "81cee1d6-151d-49de-a32c-e8ef13b2e7fb",
+      "sha256": "73a5be802fd513770be5490c5dd0d7ec8d8ac55fafc83953de151254511aa991",
+      "size_bytes": 222751097,
+      "records": 4307898,
+      "url": "https://data.mendeley.com/public-files/datasets/5w2zg5jn27/files/81cee1d6-151d-49de-a32c-e8ef13b2e7fb/file_downloaded"
+    },
+    {
+      "filename": "el_test.csv",
+      "file_id": "2dd34f52-f8a1-400a-98cf-41b0fc0162df",
+      "sha256": "30629abbf62b1cfa135729cc57fad7145b3228610fb86a68796c7b39897b10ba",
+      "size_bytes": 12901560,
+      "records": 250296,
+      "url": "https://data.mendeley.com/public-files/datasets/5w2zg5jn27/files/2dd34f52-f8a1-400a-98cf-41b0fc0162df/file_downloaded"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "observed_date": "2026-12-10",
+  "not_proven_training_time_environment": true,
+  "python": "3.11.15 | packaged by conda-forge | (main, Mar  5 2026, 16:45:40) [GCC 14.3.0]",
+  "versions": {
+    "fennomix-mhc": "0.0.1.dev0",
+    "torch": "2.6.0+cu124",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "peptdeep": "1.4.2",
+    "alphabase": "1.8.1",
+    "transformers": "5.4.0",
+    "fair-esm": "2.0.0",
+    "faiss-cpu": "1.13.2",
+    "scikit-learn": "1.8.0"
+  }
+}

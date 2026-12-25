@@ -1,0 +1,8 @@
+# Generated downstream experiment inputs/outputs; existing notebooks stay tracked.
+/.venv/
+/raw_munis_v1/
+/model_cache/
+/work/
+/outputs/
+/verification/
+/.pytest_cache/
