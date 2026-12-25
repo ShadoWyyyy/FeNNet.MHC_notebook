@@ -52,7 +52,7 @@ def main() -> None:
     parser.add_argument(
         "--id-column",
         default="ensemble_row_id",
-        help="Row id column added to the exported split files for later ensemble alignment.",
+        help="Row index within each output split.",
     )
     args = parser.parse_args()
 

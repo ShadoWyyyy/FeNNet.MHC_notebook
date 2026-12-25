@@ -7,3 +7,10 @@ model_cache/
 *.pth
 *.pkl
 *.ckpt
+.venv/
+.venv-*/
+raw_munis_v1/
+verification/
+/munis/
+/Datasets/
+.ruff_cache/

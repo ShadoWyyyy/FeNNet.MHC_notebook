@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/FennOmix/FennOmix.MHC",
   "commit": "a5323dbb6dd632d15feac112d32d29cb852bf080",
-  "role": "Version-pinned compatible training/inference implementation; not claimed as historical training Git commit",
+  "role": "Training and inference implementation for the reproduction scripts",
   "training_entrypoint": "fennomix-mhc train-binding-classifier",
   "api": "fennomix_mhc.pipeline_api.train_binding_classifier",
   "implementation": "fennomix_mhc.binding_classifier.train_binding_classifier",

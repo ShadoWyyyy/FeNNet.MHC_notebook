@@ -66,5 +66,5 @@
     "init_peptide_encoder_from_pretrained": false,
     "init_flank_encoder_from_pretrained": false
   },
-  "historical_subset_byte_hashes": "NOT_CAPTURED; regenerated subsets must not be called hash-verified historical files"
+  "historical_subset_byte_hashes": "NOT_CAPTURED"
 }
