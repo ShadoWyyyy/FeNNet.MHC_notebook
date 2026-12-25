@@ -5,7 +5,7 @@ This repository accompanies the FennOmix-MHC study of HLA class I peptide presen
 | I want to… | Start here |
 | --- | --- |
 | Build a classifier on HLA and peptide embeddings | [Architecture and PyTorch example](downstream_classifier/docs/MODEL.md) |
-| Fine-tune on MUNIS | [Environment and data](downstream_classifier/docs/SETUP.md) · [Training protocol](downstream_classifier/docs/TRAINING.md) |
+| Fine-tune the downstream classifier | [Environment and data](downstream_classifier/docs/SETUP.md) · [Training protocol](downstream_classifier/docs/TRAINING.md) |
 | Check predictive performance | [MUNIS benchmark and per-allele metrics](downstream_classifier/docs/EVALUATION.md) |
 | Compare pretrained and random initialization | [Learning curves](downstream_classifier/docs/EVALUATION.md#learning-curves) |
 | Measure throughput and GPU memory | [FennOmix-MHC and MUNIS inference benchmark](downstream_classifier/docs/SPEED.md) |
