@@ -1,4 +1,4 @@
-# Tested CPU candidate profile, not a universal platform lock.
+# Dependency versions for the Python 3.11 CPU environment.
 torch==2.9.0
 alphabase==1.7.2
 peptdeep==1.4.0

@@ -1,27 +1,26 @@
-#  FeNNet-MHC notebook
+# FennOmix-MHC research workflows
 
-*  Python jupyter notebooks for data analysis in FeNNet-MHC project.
+This repository accompanies the FennOmix-MHC study of HLA class I peptide presentation. For routine prediction, use the [FennOmix-MHC software package](https://github.com/FennOmix/FennOmix.MHC). For experiments with its pretrained encoders, start here.
 
----
+| I want to… | Start here |
+| --- | --- |
+| Build a classifier on HLA and peptide embeddings | [Architecture and PyTorch example](downstream_classifier/docs/MODEL.md) |
+| Fine-tune on MUNIS | [Environment and data](downstream_classifier/docs/SETUP.md) · [Training protocol](downstream_classifier/docs/TRAINING.md) |
+| Check predictive performance | [MUNIS benchmark and per-allele metrics](downstream_classifier/docs/EVALUATION.md) |
+| Compare pretrained and random initialization | [Learning curves](downstream_classifier/docs/EVALUATION.md#learning-curves) |
+| Measure throughput and GPU memory | [FennOmix-MHC and MUNIS inference benchmark](downstream_classifier/docs/SPEED.md) |
 
-##  Requirements / Dependencies
+## Check the reported results
 
-- Python >=3.10
-- Required modules:
-  - `fennet_mhc`
-- Operating System: Linux / macOS / Windows
-
----
-
-##  How to Use
-
-### 1. Clone the Repository
+Run with Python 3.11 on a CPU. The [experiment directory](downstream_classifier/) includes the test scores, learning-curve metrics and timing measurements.
 
 ```bash
 git clone https://github.com/ShadoWyyyy/FeNNet.MHC_notebook.git
-
+cd FeNNet.MHC_notebook/downstream_classifier
+python -m pip install -r configs/requirements-evaluation.txt
+python scripts/verify.py --out-dir verification
 ```
 
-## Downstream classifier reproducibility
+## Research notebooks
 
-The independent [downstream classifier materials](downstream_classifier/README.md) cover the paper's Figure 4b and balanced Figure 4d experiments. Existing notebooks above are preserved; these new materials use the version-pinned `fennomix_mhc` package rather than the older notebook dependency name.
+The numbered notebooks use the earlier `fennet_mhc` environment (Python 3.10+). Explore [representation learning](1-3.train.ipynb), [immunopeptidomics](2-2.generate_fasta_for_DDA.ipynb), [HLA clustering](3-1.plot_HLA_clustering.ipynb), [structural analysis](4-1.clustered_MHC_for_structure_motif.ipynb) or [fine-tuning](7-1.prep_fine_tuining_data.ipynb).

@@ -1,25 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Balanced learning-curve runner:
-# - supported alleles are filtered first
-# - all retained alleles must have both positive and negative rows
-# - sampling is capped per allele:
-#     sampled_positive = min(available_positive, target_n)
-#     sampled_negative = min(available_negative, 5 * sampled_positive)
-#
-# Default assumptions:
-# - run on the remote Linux server
-# - active environment already provides `fennomix-mhc`
-# - updated scripts exist under:
-#     research/scripts/
-# - working directory:
-#     $DATA_ROOT (set explicitly below)
-#
-# Usage:
-#   bash run_learning_curve_balanced.sh
-#   GPU=1 bash run_learning_curve_balanced.sh
-#   TARGETS="10 100 1000" SEEDS="1 2 3" bash run_learning_curve_balanced.sh
+# Train both initializations on each subset and evaluate on the same test set.
+# DATA_ROOT contains Datasets/; set RUN_DIR to a fresh absolute output path.
+# See docs/TRAINING.md in downstream_classifier/ for the shared training and prediction settings.
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "${DATA_ROOT:?Set DATA_ROOT to your benchmark working directory}"
@@ -47,7 +31,7 @@ read -r -a SEEDS <<< "${SEEDS_STR}"
 mkdir -p "${BAL_DIR}" "${RUN_DIR}"
 
 echo "== Step 1: fixed retained allele set =="
-python "${SCRIPT_DIR}"/sample_binding_train_subset_balanced.py \
+python "${SCRIPT_DIR}"/sample.py \
   --train-pool-csv "${TRAIN_POOL}" \
   --out-csv "${BAL_DIR}/reference_n1000_seed1.csv" \
   --out-meta-json "${BAL_DIR}/reference_n1000_seed1.meta.json" \
@@ -60,7 +44,7 @@ run_eval() {
   local out_json="$2"
   local out_per_allele="$3"
 
-  python "${SCRIPT_DIR}"/evaluate_binding_classifier_predictions.py \
+  python "${SCRIPT_DIR}"/../evaluate.py \
     --predictions-csv "${pred_csv}" \
     --out-json "${out_json}" \
     --out-per-allele-csv "${out_per_allele}"
@@ -165,7 +149,7 @@ for seed in "${SEEDS[@]}"; do
     meta_json="${BAL_DIR}/el_train_balanced_n${n}_seed${seed}.meta.json"
 
     echo "== Sampling balanced subset: n=${n}, seed=${seed} =="
-    python "${SCRIPT_DIR}"/sample_binding_train_subset_balanced.py \
+    python "${SCRIPT_DIR}"/sample.py \
       --train-pool-csv "${TRAIN_POOL}" \
       --retained-alleles-csv "${BAL_DIR}/retained_alleles.csv" \
       --out-csv "${subset_csv}" \

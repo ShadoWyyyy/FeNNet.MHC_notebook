@@ -24,7 +24,7 @@ def _load_supported_alleles(
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Sample a balanced training subset with fixed positive/negative counts per supported allele."
+        description="Sample a training subset with per-allele caps on positive and negative counts."
     )
     parser.add_argument("--train-pool-csv", required=True)
     parser.add_argument("--out-csv", required=True)
